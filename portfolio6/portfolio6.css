@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #222;
+  color: #fff;
+}
+
+header {
+  padding: 40px;
+  text-align: center;
+  border-bottom: 1px solid #5f0404;
+  background: #065c00;
+}
+
+main {
+  max-width: 800px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+h2 {
+  margin-bottom: 10px;
+}
+
+.skills,
+.projects {
+  list-style: none;
+  padding-left: 0;
+}
+
+.skills li,
+.projects li {
+  padding: 6px 0;
+}
+
+#skills {
+    color: #039cd4;
+}
+
+#projects {
+    color: #039cd4;
+}
+
+#about {
+    color: #039cd4;
+}
